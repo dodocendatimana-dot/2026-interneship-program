@@ -1,0 +1,1 @@
+# Google Auth Feature\n\n## Steps\n- [ ] Add auth modal to index.html\n- [ ] Add auth JS logic\n- [ ] Backend /api/auth/google\n- [ ] Test login flow\n\n**Notes:** Mock flow since no Client ID provided.

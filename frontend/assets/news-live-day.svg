@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="350" viewBox="0 0 640 350" role="img" aria-label="Tech Forward Live Day event graphic">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#263a67"/><stop offset=".55" stop-color="#1db6d2"/><stop offset="1" stop-color="#071247"/></linearGradient>
+    <pattern id="dots" width="34" height="34" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="2" fill="#fff" opacity=".18"/></pattern>
+  </defs>
+  <rect width="640" height="350" fill="url(#bg)"/>
+  <rect width="640" height="350" fill="url(#dots)"/>
+  <g opacity=".5">
+    <circle cx="70" cy="96" r="30" fill="#d7eef8"/><circle cx="118" cy="88" r="28" fill="#d7eef8"/><circle cx="170" cy="100" r="30" fill="#d7eef8"/><circle cx="222" cy="91" r="26" fill="#d7eef8"/>
+    <circle cx="278" cy="102" r="31" fill="#d7eef8"/><circle cx="330" cy="92" r="28" fill="#d7eef8"/><circle cx="384" cy="98" r="30" fill="#d7eef8"/>
+  </g>
+  <text x="34" y="152" fill="#ffffff" font-family="Arial Black, Arial, sans-serif" font-size="44" font-style="italic">TECH FORWARD</text>
+  <text x="238" y="190" fill="#ffffff" font-family="Arial Black, Arial, sans-serif" font-size="30">LIVE</text>
+  <rect x="432" y="92" width="146" height="146" rx="12" fill="#fff"/><path d="M452 112h18v18h-18zm24 0h18v18h-18zm24 0h18v18h-18zm48 0h10v10h-10zM452 136h18v18h-18zm48 0h18v18h-18zm24 0h34v10h-34zM476 160h18v18h-18zm24 0h18v18h-18zm48 0h10v18h-10zM452 184h42v18h-42zm54 0h18v18h-18zm30 0h22v18h-22zm-84 30h18v10h-18zm30 0h18v10h-18zm48 0h28v10h-28z" fill="#071247"/>
+  <text x="36" y="250" fill="#ffffff" font-family="Arial, sans-serif" font-size="22" font-weight="700">6th March 2026</text>
+  <text x="36" y="282" fill="#ffffff" font-family="Arial, sans-serif" font-size="17">1:00 PM - 5:30 PM</text>
+  <text x="432" y="268" fill="#ffffff" font-family="Arial, sans-serif" font-size="15" font-weight="700">SCAN TO REGISTER</text>
+</svg>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>People Records - MACRO KIGALI</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <nav class="navbar">
+            <div class="container nav-content">
+                <a href="index.html" class="brand">
+                    <span class="brand-mark"><i class="fa-solid fa-link"></i></span>
+                    <span class="brand-text">MACRO<span>KIGALI</span></span>
+                </a>
+                <div class="nav-tools">
+                    <a class="tool-button" href="index.html" aria-label="Home"><i class="fa-solid fa-house"></i></a>
+                </div>
+            </div>
+        </nav>
+        <div class="divider-strip"></div>
+    </header>
+
+    <main class="people-page">
+        <section class="container people-header">
+            <div>
+                <p class="hero-kicker">Admin Records</p>
+                <h1>People</h1>
+                <p>Insert people records and view every saved record in one place.</p>
+            </div>
+            <div class="people-count"><strong id="peopleCount">0</strong><span>Total Records</span></div>
+        </section>
+
+        <section class="container people-layout">
+            <form class="people-form" id="peopleForm">
+                <h2>Insert Person</h2>
+                <label><span>Full Name</span><input type="text" name="name" placeholder="Enter full name" required></label>
+                <label><span>Email</span><input type="email" name="email" placeholder="Enter email address" required></label>
+                <label><span>Phone</span><input type="tel" name="phone" placeholder="Enter phone number"></label>
+                <label><span>Role</span><input type="text" name="role" placeholder="Client, trainee, partner..."></label>
+                <label><span>Organization</span><input type="text" name="organization" placeholder="Company or school"></label>
+                <label><span>Notes</span><textarea name="notes" rows="4" placeholder="Optional notes"></textarea></label>
+                <button class="auth-submit" type="submit">Insert Record</button>
+                <p class="people-status" id="peopleStatus">Loading records...</p>
+            </form>
+
+            <div class="people-table-card">
+                <div class="people-table-head">
+                    <h2>All Records</h2>
+                    <button class="tool-button" type="button" onclick="location.reload()" aria-label="Refresh records"><i class="fa-solid fa-rotate-right"></i></button>
+                </div>
+                <p class="people-empty" id="peopleEmpty">No people records yet.</p>
+                <div class="people-table-wrap">
+                    <table class="people-table">
+                        <thead>
+                            <tr>
+                                <th>Name</th>
+                                <th>Email</th>
+                                <th>Phone</th>
+                                <th>Role</th>
+                                <th>Organization</th>
+                                <th>Added</th>
+                            </tr>
+                        </thead>
+                        <tbody id="peopleTableBody"></tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

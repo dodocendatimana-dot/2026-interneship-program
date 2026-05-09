@@ -1,0 +1,69 @@
+<!-- Auth Modal Template - Copy this before </body> in all pages -->
+<div class="auth-modal" id="authModal">
+    <div class="auth-modal-content">
+        <button class="modal-close" id="modalClose"><i class="fa-solid fa-xmark"></i></button>
+        <div class="auth-tabs">
+            <button class="auth-tab active" data-tab="sign-in">Sign In</button>
+            <button class="auth-tab" data-tab="sign-up">Sign Up</button>
+        </div>
+        <div class="auth-tab-panel active" id="signInPanel">
+            <h2>Sign In to MACRO KIGALI</h2>
+            <form class="auth-form">
+                <div class="form-group">
+                    <label for="loginEmail">Email</label>
+                    <input type="email" id="loginEmail" required>
+                </div>
+                <div class="form-group">
+                    <label for="loginPassword">Password</label>
+                    <div class="password-field">
+                        <input type="password" id="loginPassword" required>
+                        <button type="button" class="password-toggle" id="loginToggle"><i class="fa-solid fa-eye-slash"></i></button>
+                    </div>
+                </div>
+                <button type="submit" class="auth-submit">Sign In</button>
+            </form>
+            <button class="google-button" id="googleSignIn">
+                <i class="fab fa-google"></i> Continue with Google
+            </button>
+        </div>
+        <div class="auth-tab-panel" id="signUpPanel">
+            <h2>Create Account</h2>
+            <form class="auth-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="signupFirstName">First Name</label>
+                        <input type="text" id="signupFirstName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="signupLastName">Last Name</label>
+                        <input type="text" id="signupLastName" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="signupEmail">Email</label>
+                    <input type="email" id="signupEmail" required>
+                </div>
+                <div class="form-group">
+                    <label for="signupPhone">Phone (optional)</label>
+                    <input type="tel" id="signupPhone">
+                </div>
+                <div class="form-group">
+                    <label for="signupPassword">Password</label>
+                    <div class="password-field">
+                        <input type="password" id="signupPassword" required minlength="6">
+                        <button type="button" class="password-toggle" id="signupToggle"><i class="fa-solid fa-eye-slash"></i></button>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>
+                        <input type="checkbox" required> I agree to terms & conditions
+                    </label>
+                </div>
+                <button type="submit" class="auth-submit">Create Account</button>
+            </form>
+            <button class="google-button" id="googleSignUp">
+                <i class="fab fa-google"></i> Continue with Google
+            </button>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="350" viewBox="0 0 640 350" role="img" aria-label="AI training program graphic">
+  <defs><linearGradient id="bg" x1="0" x2="1"><stop stop-color="#9fc8df"/><stop offset="1" stop-color="#b5d3bd"/></linearGradient></defs>
+  <rect width="640" height="350" fill="url(#bg)"/>
+  <g stroke="#ffffff" stroke-width="4" opacity=".9" fill="none"><path d="M154 92h60v116h-60zM106 60h90v150h-90zM214 146h88M214 200h88M352 98h-62M352 196h-50"/></g>
+  <rect x="330" y="70" width="250" height="180" rx="8" fill="#29384d"/><rect x="346" y="88" width="218" height="134" fill="#f4f7fb"/>
+  <rect x="368" y="108" width="174" height="12" fill="#2e73be"/><rect x="368" y="142" width="54" height="52" fill="#b6d765"/><path d="M368 194l54-52 54 52z" fill="#7ba2c8"/><rect x="494" y="142" width="48" height="18" fill="#c9d3df"/><rect x="494" y="174" width="48" height="18" fill="#c9d3df"/>
+  <rect x="168" y="168" width="88" height="150" rx="8" fill="#2b3a4f"/><rect x="180" y="188" width="64" height="100" fill="#f5f7fb"/><path d="M180 270l64-64 64 64z" fill="#a6c96b" transform="translate(0 -16)"/>
+  <circle cx="298" cy="150" r="42" fill="#17306d"/><text x="298" y="142" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="20" font-weight="700">SAN</text><text x="298" y="166" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="18" font-weight="700">TECH</text>
+</svg>

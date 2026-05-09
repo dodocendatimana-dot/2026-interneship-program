@@ -1,0 +1,13 @@
+{
+    "name": "macr-website",
+    "version": "1.0.0",
+    "description": "MACRO Kigali website with frontend and backend",
+    "scripts": {
+        "start": "cd backend && npm start",
+        "install-backend": "cd backend && npm install",
+        "dev": "cd backend && npm start"
+    },
+    "keywords": ["website", "node", "express"],
+    "author": "",
+    "license": "ISC"
+}
